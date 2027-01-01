@@ -8,7 +8,7 @@
 
 ## What I learned:
 - Age alone explains very little of the variation in Beauty spend.
-- Age may matter more in combinaiton with other features, hence the separation by gender.
+- Age may matter more in combination with other features, hence the separation by gender.
 
 ## What I'm unsure about:
 - I've still yet to learn more about the method I've used, and develop the insight to notice gaps in my reasoning and practice. This entails:
